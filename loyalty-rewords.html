@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Loyalty & Rewards</title>
+
+    <link rel="stylesheet" href="css/pos-customer-style.css">
+</head>
+
+<body>
+
+    <div class="app-shell">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <a class="brand" href="index-pos-customer.html">
+                <span class="brand-mark">S</span>
+                <span>SuperShop</span>
+            </a>
+
+            <p>MANAGEMENT SUITE</p>
+
+            <nav>
+                <a class="nav-link" href="index-pos-customer.html">Overview</a>
+                <a class="nav-link" href="smart-pos.html">Smart POS</a>
+                <a class="nav-link" href="loyalty-rewards.html">Loyalty & Rewards</a>
+                <a class="nav-link" href="product-wishlist.html">Product Wishlist</a>
+            </nav>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <h2>Customer Loyalty & Rewards</h2>
+                <a href="index-pos-customer.html">Back to Overview</a>
+            </header>
+
+            <section class="page-heading">
+
+                <h1>Customer Loyalty & Rewards</h1>
+
+                <p>
+                    Manage customer profiles, membership levels
+                    and loyalty point balances.
+                </p>
+
+            </section>
+
+            <!-- Statistics -->
+            <section class="module-grid">
+
+                <article class="feature-card">
+                    <h3>Total Members</h3>
+                    <h2>850</h2>
+                    <p>Registered loyalty members</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3>Total Points</h3>
+                    <h2>25,600</h2>
+                    <p>Points earned by customers</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3>Reward Redeemed</h3>
+                    <h2>120</h2>
+                    <p>Successfully redeemed rewards</p>
+                </article>
+
+            </section>
+
+            <!-- Customer Information -->
+            <section class="feature-card">
+
+                <h2>Customer Membership Details</h2>
+
+                <input type="text" placeholder="Search customer..." data-filter-table="#customerTable">
+
+                <div style="overflow-x:auto;">
+
+                    <table id="customerTable">
+
+                        <thead>
+                            <tr>
+                                <th>Customer ID</th>
+                                <th>Customer Name</th>
+                                <th>Membership</th>
+                                <th>Loyalty Points</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>C001</td>
+                                <td>Rahim Ahmed</td>
+                                <td>Gold</td>
+                                <td>1500</td>
+                                <td>Active</td>
+                            </tr>
+
+                            <tr>
+                                <td>C002</td>
+                                <td>Karim Hasan</td>
+                                <td>Silver</td>
+                                <td>900</td>
+                                <td>Active</td>
+                            </tr>
+
+                            <tr>
+                                <td>C003</td>
+                                <td>Sumaiya Akter</td>
+                                <td>Platinum</td>
+                                <td>2500</td>
+                                <td>Active</td>
+                            </tr>
+
+                            <tr>
+                                <td>C004</td>
+                                <td>Nusrat Jahan</td>
+                                <td>Bronze</td>
+                                <td>400</td>
+                                <td>Active</td>
+                            </tr>
+
+                            <tr>
+                                <td>C005</td>
+                                <td>Tanvir Hossain</td>
+                                <td>Gold</td>
+                                <td>1800</td>
+                                <td>Active</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+            <!-- Membership Levels -->
+            <section>
+
+                <h2>Membership Levels</h2>
+
+                <div class="module-grid">
+
+                    <article class="feature-card">
+                        <h3>Bronze</h3>
+                        <h2>5%</h2>
+                        <p>Basic customer rewards</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <h3>Silver</h3>
+                        <h2>10%</h2>
+                        <p>Silver membership rewards</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <h3>Gold</h3>
+                        <h2>15%</h2>
+                        <p>Premium customer rewards</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <h3>Platinum</h3>
+                        <h2>20%</h2>
+                        <p>Special customer rewards</p>
+                    </article>
+
+                </div>
+
+            </section>
+
+            <footer>
+                <p>&copy; 2026 SuperShop Management System</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="js/pos-customer-script.js"></script>
+
+</body>
+
+</html>

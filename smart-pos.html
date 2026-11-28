@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart POS & Digital Receipt</title>
+
+    <link rel="stylesheet" href="css/pos-customer-style.css">
+</head>
+
+<body>
+
+    <div class="app-shell">
+
+        <aside class="sidebar">
+
+            <a class="brand" href="index-pos-customer.html">
+                <span class="brand-mark">S</span>
+                <span>
+                    Super<span class="brand-light">Shop</span>
+                    <small>MANAGEMENT SUITE</small>
+                </span>
+            </a>
+
+            <div class="nav-label">WORKSPACE</div>
+
+            <a class="nav-link" href="index-pos-customer.html">▦ Overview</a>
+
+            <div class="nav-label">MODULES</div>
+
+            <a class="nav-link" href="#">◈ Admin Control</a>
+            <a class="nav-link" href="#">▤ Store Operations</a>
+            <a class="nav-link" href="#">▣ Inventory</a>
+
+            <a class="nav-link active" href="index-pos-customer.html">
+                🛒 POS & Customers
+            </a>
+
+            <div class="sidebar-bottom">
+                <div class="avatar">AD</div>
+                <div>
+                    <strong>Admin User</strong>
+                    <small>Management Suite</small>
+                </div>
+                <span class="online-dot"></span>
+            </div>
+
+        </aside>
+
+
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <div class="eyebrow">POS / CHECKOUT</div>
+                    <h1>Smart POS & Digital Receipt</h1>
+                </div>
+
+                <div class="top-actions">
+                    <button class="icon-btn" onclick="alert('No new notifications')">
+                        ♧
+                    </button>
+                    <div class="top-avatar">AD</div>
+                </div>
+
+            </header>
+
+
+            <div class="breadcrumbs">
+                <a href="index-pos-customer.html">Overview</a>
+                / POS & Customer / Smart POS
+            </div>
+
+
+            <section class="intro-card">
+
+                <h2>Smart POS & Digital Receipt</h2>
+
+                <p>
+                    Click a product to add it to the cart.
+                    Change quantities, remove items and complete checkout.
+                </p>
+
+            </section>
+
+
+            <div class="pos-layout">
+
+                <!-- Product Section -->
+                <section class="panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h3>Choose Products</h3>
+                            <p>Click an item to add it to the cart</p>
+                        </div>
+
+                    </div>
+
+
+                    <input type="text" class="search-input" id="posSearch" placeholder="Search product...">
+
+
+                    <div class="product-grid" id="posProducts">
+
+
+                        <button class="product-tile" data-product-name="Premium Rice" data-product-price="70">
+
+                            <span class="product-emoji">🍚</span>
+
+                            <b>Premium Rice</b>
+
+                            <small>Grocery · per kg</small>
+
+                            <strong>৳70.00</strong>
+
+                        </button>
+
+
+                        <button class="product-tile" data-product-name="Mineral Water" data-product-price="20">
+
+                            <span class="product-emoji">💧</span>
+
+                            <b>Mineral Water</b>
+
+                            <small>Beverages · 1 bottle</small>
+
+                            <strong>৳20.00</strong>
+
+                        </button>
+
+
+                        <button class="product-tile" data-product-name="Potato Chips" data-product-price="30">
+
+                            <span class="product-emoji">🥔</span>
+
+                            <b>Potato Chips</b>
+
+                            <small>Snacks · 1 pack</small>
+
+                            <strong>৳30.00</strong>
+
+                        </button>
+
+
+                        <button class="product-tile" data-product-name="Fresh Milk" data-product-price="90">
+
+                            <span class="product-emoji">🥛</span>
+
+                            <b>Fresh Milk</b>
+
+                            <small>Dairy · 1 litre</small>
+
+                            <strong>৳90.00</strong>
+
+                        </button>
+
+
+                        <button class="product-tile" data-product-name="Bananas" data-product-price="60">
+
+                            <span class="product-emoji">🍌</span>
+
+                            <b>Bananas</b>
+
+                            <small>Fruit · per dozen</small>
+
+                            <strong>৳60.00</strong>
+
+                        </button>
+
+
+                        <button class="product-tile" data-product-name="Dish Soap" data-product-price="120">
+
+                            <span class="product-emoji">🧴</span>
+
+                            <b>Dish Soap</b>
+
+                            <small>Household · 1 bottle</small>
+
+                            <strong>৳120.00</strong>
+
+                        </button>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Cart Section -->
+                <section class="panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h3>Current Order</h3>
+                            <p>Digital receipt preview</p>
+                        </div>
+
+                        <span class="tag">DEMO</span>
+
+                    </div>
+
+
+                    <div id="cartLines">
+
+                        <div class="empty-state">
+                            Your cart is empty.
+                            <br>
+                            Choose a product to get started.
+                        </div>
+
+                    </div>
+
+
+                    <div class="cart-total">
+                        <span>Subtotal</span>
+                        <b id="cartSubtotal">৳0.00</b>
+                    </div>
+
+
+                    <div class="cart-total">
+                        <span>Tax</span>
+                        <span>Included in demo</span>
+                    </div>
+
+
+                    <div class="cart-total final">
+                        <span>Total</span>
+                        <span id="cartTotal">৳0.00</span>
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="paymentMethod">
+                            Payment Method
+                        </label>
+
+                        <select id="paymentMethod">
+
+                            <option>Cash</option>
+                            <option>Card (demo)</option>
+                            <option>Mobile banking (demo)</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-actions">
+
+                        <button class="button button-primary" id="checkoutButton">
+
+                            Complete Demo Checkout
+
+                        </button>
+
+                    </div>
+
+
+                    <p class="metric-note">
+                        Front-end demonstration only.
+                        No real payment is processed.
+                    </p>
+
+                </section>
+
+            </div>
+
+
+            <footer class="footer">
+
+                <span>© 2026 SuperShop Management Suite</span>
+
+                <span>Demo interface · Sample data only</span>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <script src="js/pos-customer-script.js"></script>
+
+</body>
+
+</html>

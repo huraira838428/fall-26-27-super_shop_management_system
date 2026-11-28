@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Search & Wishlist</title>
+
+    <link rel="stylesheet" href="css/pos-customer-style.css">
+</head>
+
+<body>
+
+    <div class="app-shell">
+
+        <aside class="sidebar">
+
+            <a class="brand" href="index-pos-customer.html">
+
+                <span class="brand-mark">S</span>
+
+                <span>
+                    Super<span class="brand-light">Shop</span>
+                    <small>MANAGEMENT SUITE</small>
+                </span>
+
+            </a>
+
+
+            <div class="nav-label">WORKSPACE</div>
+
+            <a class="nav-link" href="index-pos-customer.html">
+                ▦ Overview
+            </a>
+
+
+            <div class="nav-label">MODULES</div>
+
+            <a class="nav-link" href="#">◈ Admin Control</a>
+
+            <a class="nav-link" href="#">▤ Store Operations</a>
+
+            <a class="nav-link" href="#">▣ Inventory</a>
+
+            <a class="nav-link active" href="index-pos-customer.html">
+                🛒 POS & Customers
+            </a>
+
+
+            <div class="sidebar-bottom">
+
+                <div class="avatar">AD</div>
+
+                <div>
+                    <strong>Admin User</strong>
+                    <small>Management Suite</small>
+                </div>
+
+                <span class="online-dot"></span>
+
+            </div>
+
+        </aside>
+
+
+        <main class="main-content">
+
+
+            <header class="topbar">
+
+                <div>
+
+                    <div class="eyebrow">
+                        CUSTOMERS / PRODUCT DISCOVERY
+                    </div>
+
+                    <h1>Product Search & Wishlist</h1>
+
+                </div>
+
+
+                <div class="top-actions">
+
+                    <button class="icon-btn" onclick="alert('No new notifications')">
+                        ♧
+                    </button>
+
+                    <div class="top-avatar">AD</div>
+
+                </div>
+
+            </header>
+
+
+            <div class="breadcrumbs">
+
+                <a href="index-pos-customer.html">Overview</a>
+                / POS & Customer / Product Wishlist
+
+            </div>
+
+
+            <section class="intro-card">
+
+                <h2>Product Search & Wishlist</h2>
+
+                <p>
+                    Search the sample catalog and add products
+                    to a wishlist. This is a front-end demo using sample data.
+                </p>
+
+            </section>
+
+
+            <!-- Product Search -->
+
+            <section class="panel">
+
+                <div class="panel-heading">
+
+                    <div>
+
+                        <h3>Explore Products</h3>
+
+                        <p>
+                            Sample catalog — wishlist controls work in this demo
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <input type="text" class="search-input" id="wishlistSearch" placeholder="Search products...">
+
+            </section>
+
+
+            <!-- Product Cards -->
+
+            <div class="module-grid" id="wishlistGrid">
+
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">🍎</div>
+
+                    <h3>Red Apples</h3>
+
+                    <p>Fruit · Available now</p>
+
+                    <strong>৳180</strong>
+
+                    <br><br>
+
+                    <button class="button" data-wishlist>
+                        ♡ Add to wishlist
+                    </button>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">🥛</div>
+
+                    <h3>Fresh Milk</h3>
+
+                    <p>Dairy · Available now</p>
+
+                    <strong>৳90</strong>
+
+                    <br><br>
+
+                    <button class="button" data-wishlist>
+                        ♡ Add to wishlist
+                    </button>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">🍪</div>
+
+                    <h3>Oat Cookies</h3>
+
+                    <p>Snacks · Available now</p>
+
+                    <strong>৳85</strong>
+
+                    <br><br>
+
+                    <button class="button" data-wishlist>
+                        ♡ Add to wishlist
+                    </button>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">☕</div>
+
+                    <h3>Ground Coffee</h3>
+
+                    <p>Beverages · Available now</p>
+
+                    <strong>৳320</strong>
+
+                    <br><br>
+
+                    <button class="button" data-wishlist>
+                        ♡ Add to wishlist
+                    </button>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">🧴</div>
+
+                    <h3>Dish Soap</h3>
+
+                    <p>Household · Available now</p>
+
+                    <strong>৳120</strong>
+
+                    <br><br>
+
+                    <button class="button" data-wishlist>
+                        ♡ Add to wishlist
+                    </button>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">🍚</div>
+
+                    <h3>Premium Rice</h3>
+
+                    <p>Grocery · Available now</p>
+
+                    <strong>৳70</strong>
+
+                    <br><br>
+
+                    <button class="button" data-wishlist>
+                        ♡ Add to wishlist
+                    </button>
+
+                </article>
+
+
+            </div>
+
+
+            <footer class="footer">
+
+                <span>© 2026 SuperShop Management Suite</span>
+
+                <span>Demo interface · Sample data only</span>
+
+            </footer>
+
+
+        </main>
+
+    </div>
+
+
+    <script src="js/pos-customer-script.js"></script>
+
+</body>
+
+</html>
