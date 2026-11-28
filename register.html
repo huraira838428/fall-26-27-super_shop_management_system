@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | SuperShop</title>
+    <link rel="stylesheet" href="css/admin-style.css">
+</head>
+<body class="auth-page">
+    <header class="auth-topbar">
+        <a class="auth-brand" href="index.html">
+            <span class="brand-mark">S</span>
+            <span>Super<span class="brand-light">Shop</span></span>
+        </a>
+        <a class="auth-top-link" href="index.html">Back to login</a>
+    </header>
+
+    <main class="auth-container">
+        <section class="auth-card wide">
+            <div class="auth-mark">S</div>
+            <h1>Create account</h1>
+            <p class="auth-subtitle">Submit your registration information for the SuperShop demo.</p>
+            <div class="auth-notice">This version uses four fixed demo accounts. New registration is not connected to login authentication.</div>
+            <p id="registerMessage" class="message" role="status" aria-live="polite"></p>
+
+            <form class="auth-form" onsubmit="return validateRegister();">
+                <div class="auth-row">
+                    <div class="auth-field" style="flex:1">
+                        <label for="name">Full name</label>
+                        <input type="text" id="name" name="name" required minlength="3" placeholder="Your full name">
+                    </div>
+                    <div class="auth-field" style="flex:1">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email" required placeholder="name@example.com">
+                    </div>
+                </div>
+                <div class="auth-field">
+                    <label for="requestedRole">Requested role</label>
+                    <select id="requestedRole" name="requestedRole" required>
+                        <option value="">Select a role</option>
+                        <option value="Manager">Manager</option>
+                        <option value="Inventory">Inventory</option>
+                        <option value="Customer">Customer</option>
+                    </select>
+                </div>
+                <div class="auth-actions">
+                    <button class="auth-primary-button" type="submit">Submit request</button>
+                    <a class="auth-secondary-button" href="index.html">Back to login</a>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="auth-footer">© 2026 SuperShop Management Suite · Front-end demo</footer>
+    <script src="js/register.js"></script>
+</body>
+</html>

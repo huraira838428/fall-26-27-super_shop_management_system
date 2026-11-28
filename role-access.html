@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Role-Based Access Control | SuperShop</title>
+    <link rel="stylesheet" href="css/admin-style.css">
+</head>
+<body data-required-role="Admin" data-root="">
+    <div class="app-shell">
+        <aside class="sidebar">
+            <a class="brand" href="admin.html"><span class="brand-mark">S</span><span>Super<span class="brand-light">Shop</span><small>MANAGEMENT SUITE</small></span></a>
+            <div class="nav-label">WORKSPACE</div>
+            <a class="nav-link" href="admin.html"><span>▦</span> Overview</a>
+            <div class="nav-label">MODULES</div>
+            <a class="nav-link active" href="admin-control.html"><span>◈</span> Admin Control</a>
+            <a class="nav-link" href="manager/manager.html"><span>▤</span> Store Operations</a>
+            <a class="nav-link" href="inventory/inventory.html"><span>▣</span> Inventory</a>
+            <a class="nav-link" href="pos-customer/pos-customer.html"><span>🛒</span> POS & Customers</a>
+            <div class="sidebar-bottom">
+                <div class="avatar" data-user-initials>AD</div>
+                <div><strong data-user-name>Admin User</strong><small data-user-role>Admin</small></div>
+                <span class="online-dot"></span>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+                    <div class="eyebrow">ADMIN / USER MANAGEMENT</div>
+                    <h1>Role-Based Access Control</h1>
+                </div>
+                <div class="top-actions">
+                    <button class="icon-btn" title="Notifications" aria-label="Notifications">♧</button>
+                    <div class="top-avatar" data-user-initials>AD</div>
+                    <button class="logout-button" onclick="logout('index.html')">Log out</button>
+                </div>
+            </header>
+
+            <div class="breadcrumbs"><a href="admin.html">Overview</a> &nbsp; / &nbsp; Admin &nbsp; / &nbsp; Role-Based Access Control</div>
+            <section class="intro-card">
+                <h2>Role-Based Access Control</h2>
+                <p>Manage the example user list and the roles attached to each account. This demo does not create real login credentials.</p>
+            </section>
+
+            <section class="panel">
+                <div class="panel-heading">
+                    <div><h3>Create a user record</h3><p>Add a name, email, role and account status to the browser demo list</p></div>
+                    <span class="tag">Local demo</span>
+                </div>
+                <div id="userFormMessage" class="notice hidden" role="status"></div>
+                <form id="userForm">
+                    <div class="form-grid">
+                        <div class="field"><label for="newName">Full name</label><input id="newName" type="text" required minlength="3" placeholder="e.g. Samira Ahmed"></div>
+                        <div class="field"><label for="newEmail">Email address</label><input id="newEmail" type="email" required placeholder="name@example.com"></div>
+                        <div class="field">
+                            <label for="newRole">Role</label>
+                            <select id="newRole" required>
+                                <option value="Manager">Manager</option>
+                                <option value="Inventory">Inventory</option>
+                                <option value="Customer">Customer</option>
+                                <option value="Admin">Admin</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="newStatus">Account status</label>
+                            <select id="newStatus"><option>Active</option><option>Pending</option><option>Suspended</option></select>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button class="button button-primary" type="submit">＋ Add user record</button>
+                        <button class="button-secondary" type="reset">Reset</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="panel data-table">
+                <div class="panel-heading">
+                    <div><h3>User accounts</h3><p><span id="userCount">3</span> records in this browser demo</p></div>
+                    <span class="tag">Sample list</span>
+                </div>
+                <div class="table-toolbar">
+                    <input class="search-input" data-filter-table="#userTable" placeholder="Search users by name, email or role..." aria-label="Search users">
+                </div>
+                <div class="table-wrap">
+                    <table id="userTable">
+                        <thead><tr><th>NAME</th><th>EMAIL</th><th>ROLE</th><th>STATUS</th><th>ACTION</th></tr></thead>
+                        <tbody id="userTableBody"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <footer class="footer"><span>© 2026 SuperShop Management Suite</span><span>Demo interface · Sample data only</span></footer>
+        </main>
+    </div>
+    <script src="js/common.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/role-access.js"></script>
+</body>
+</html>

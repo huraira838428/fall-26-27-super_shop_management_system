@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperShop | Management Dashboard</title>
+    <link rel="stylesheet" href="css/admin-style.css">
+</head>
+
+<body data-protected="true" data-root="">
+    <div class="app-shell">
+        <aside class="sidebar">
+            <a class="brand" href="admin.html"><span class="brand-mark">S</span><span>Super<span
+                        class="brand-light">Shop</span><small>MANAGEMENT SUITE</small></span></a>
+            <div class="nav-label">WORKSPACE</div>
+            <a class="nav-link active" href="admin.html"><span>▦</span> Overview</a>
+            <div class="nav-label">MODULES</div>
+            <a class="nav-link" href="admin-control.html"><span>◈</span> Admin Control</a>
+            <a class="nav-link" href="manager/manager.html"><span>▤</span> Store Operations</a>
+            <a class="nav-link" href="inventory/inventory.html"><span>▣</span> Inventory</a>
+            <a class="nav-link" href="pos-customer/pos-customer.html"><span>🛒</span> POS & Customers</a>
+            <div class="sidebar-bottom">
+                <div class="avatar" data-user-initials>SS</div>
+                <div><strong data-user-name>Shop User</strong><small data-user-role>Account</small></div><span
+                    class="online-dot"></span>
+            </div>
+        </aside>
+        <main class="main-content">
+            <header class="topbar">
+                <div><button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button><span
+                        class="eyebrow" id="dashboardDate">SUPER SHOP MANAGEMENT</span>
+                    <h1>Dashboard overview</h1>
+                </div>
+                <div class="top-actions"><button class="icon-btn" title="Notifications"
+                        aria-label="Notifications">♧</button>
+                    <div class="top-avatar" data-user-initials>SS</div><button class="logout-button"
+                        onclick="logout('index.html')">Log out</button>
+                </div>
+            </header>
+            <section class="welcome-panel">
+                <div><span class="pill pill-light">YOUR BUSINESS AT A GLANCE</span>
+                    <h2>Welcome, <span data-user-greeting>Admin</span> 👋</h2>
+                    <p>Here’s what’s happening at your Super Shop today.</p><a class="button button-white"
+                        href="manager/manager.html">View store operations <span>↗</span></a>
+                </div>
+                <div class="welcome-art">
+                    <div class="art-circle">S</div>
+                    <div class="art-card">✦ &nbsp; SHOP SMARTER</div>
+                </div>
+            </section>
+            <section class="section-heading">
+                <div>
+                    <h2>Business snapshot</h2>
+                    <p>Illustrative key metrics from across your store</p>
+                </div><select class="select-control" aria-label="Report period">
+                    <option>Today</option>
+                    <option>This week</option>
+                    <option>This month</option>
+                </select>
+            </section>
+            <section class="metric-grid">
+                <article class="metric-card">
+                    <div class="metric-top"><span>Total sales</span><span class="metric-icon mint">৳</span></div>
+                    <strong>৳ 48,520</strong><small class="positive">↗ 12.8% <span>vs. yesterday</span></small>
+                    <div class="mini-bars"><i style="height:35%"></i><i style="height:55%"></i><i
+                            style="height:43%"></i><i style="height:70%"></i><i style="height:58%"></i><i
+                            style="height:88%"></i><i style="height:75%"></i></div>
+                </article>
+                <article class="metric-card">
+                    <div class="metric-top"><span>Orders completed</span><span class="metric-icon lavender">▤</span>
+                    </div><strong>326</strong><small class="positive">↗ 8.2% <span>vs. yesterday</span></small>
+                    <div class="metric-note">Average order value <b>৳148.83</b></div>
+                </article>
+                <article class="metric-card">
+                    <div class="metric-top"><span>Products in stock</span><span class="metric-icon peach">▣</span></div>
+                    <strong>1,284</strong><small class="warning-text">18 items <span>need attention</span></small>
+                    <div class="stock-track"><span style="width:76%"></span></div>
+                    <div class="metric-note">Stock health <b>76%</b></div>
+                </article>
+                <article class="metric-card">
+                    <div class="metric-top"><span>Estimated profit</span><span class="metric-icon blue">↗</span></div>
+                    <strong>৳ 12,840</strong><small class="positive">↗ 6.4% <span>this week</span></small>
+                    <div class="metric-note">Profit margin <b>26.5%</b></div>
+                </article>
+            </section>
+            <section class="content-grid">
+                <article class="panel sales-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3>Sales performance</h3>
+                            <p>Illustrative revenue overview for the week</p>
+                        </div><span class="chart-legend"><i></i> Revenue</span>
+                    </div>
+                    <div class="chart-total">৳ 2,84,650 <span class="positive">+9.4%</span></div>
+                    <div class="chart" aria-label="Illustrative sales chart">
+                        <div class="y-labels"><span>৳50k</span><span>৳35k</span><span>৳20k</span><span>৳5k</span></div>
+                        <div class="chart-area">
+                            <div class="grid-lines"><i></i><i></i><i></i><i></i></div><svg viewBox="0 0 600 180"
+                                preserveAspectRatio="none" role="img" aria-label="Sales line trend">
+                                <defs>
+                                    <linearGradient id="fill" x1="0" x2="0" y1="0" y2="1">
+                                        <stop offset="0%" stop-color="#19a875" stop-opacity=".22" />
+                                        <stop offset="100%" stop-color="#19a875" stop-opacity="0" />
+                                    </linearGradient>
+                                </defs>
+                                <path
+                                    d="M0,135 C35,120 45,140 80,105 S130,112 160,83 S210,100 245,68 S300,82 330,58 S390,85 420,47 S475,65 510,32 S565,52 600,18 L600,180 L0,180Z"
+                                    fill="url(#fill)" />
+                                <path
+                                    d="M0,135 C35,120 45,140 80,105 S130,112 160,83 S210,100 245,68 S300,82 330,58 S390,85 420,47 S475,65 510,32 S565,52 600,18"
+                                    fill="none" stroke="#19a875" stroke-width="3" vector-effect="non-scaling-stroke" />
+                            </svg>
+                            <div class="x-labels">
+                                <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                <article class="panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3>Quick actions</h3>
+                            <p>Open a management module</p>
+                        </div>
+                    </div>
+                    <div class="quick-list"><a href="inventory/inventory.html"><span
+                                class="quick-icon mint">＋</span><span><b>Inventory dashboard</b><small>Review stock and
+                                    products</small></span><span class="arrow">↗</span></a><a
+                            href="manager/manager.html"><span class="quick-icon lavender">▤</span><span><b>Store
+                                    operations</b><small>View sales and orders</small></span><span
+                                class="arrow">↗</span></a><a href="pos-customer/pos-customer.html"><span
+                                class="quick-icon peach">🛒</span><span><b>Customer area</b><small>Open customer
+                                    services</small></span><span class="arrow">↗</span></a><a
+                            href="admin-control.html"><span class="quick-icon blue">◈</span><span><b>Admin
+                                    control</b><small>Manage access and reports</small></span><span
+                                class="arrow">↗</span></a></div>
+                </article>
+            </section>
+            <section class="panel table-panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Recent transactions</h3>
+                        <p>Illustrative customer purchases</p>
+                    </div><span class="tag">Sample data</span>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ORDER ID</th>
+                                <th>CUSTOMER</th>
+                                <th>DATE & TIME</th>
+                                <th>PAYMENT</th>
+                                <th>AMOUNT</th>
+                                <th>STATUS</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><b>#SS-1048</b></td>
+                                <td><span class="customer-cell"><span class="table-avatar a1">RK</span> Rahim
+                                        Khan</span></td>
+                                <td>28 Oct, 10:42 AM</td>
+                                <td>Mobile banking</td>
+                                <td><b>৳ 1,250</b></td>
+                                <td><span class="status status-success">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td><b>#SS-1047</b></td>
+                                <td><span class="customer-cell"><span class="table-avatar a2">NS</span> Nusrat
+                                        Sultana</span></td>
+                                <td>28 Oct, 10:26 AM</td>
+                                <td>Card</td>
+                                <td><b>৳ 860</b></td>
+                                <td><span class="status status-success">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td><b>#SS-1046</b></td>
+                                <td><span class="customer-cell"><span class="table-avatar a3">MA</span> Mehedi
+                                        Ahmed</span></td>
+                                <td>28 Oct, 10:08 AM</td>
+                                <td>Cash</td>
+                                <td><b>৳ 430</b></td>
+                                <td><span class="status status-pending">Refund review</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <footer class="footer"><span>© 2026 SuperShop Management Suite</span><span>Illustrative dashboard · Sample
+                    data only</span></footer>
+        </main>
+    </div>
+    <script src="js/common.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
